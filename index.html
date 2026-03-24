@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Class 10G - THPT Hưng Yên</title>
+    <style>
+        :root {
+            --primary-blue: #3b82f6;
+            --accent-orange: #f97316;
+            --bg-color: #f8fafc;
+            --text-main: #1e293b;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            background-image: url('https://www.transparenttextures.com/patterns/crumpled-paper.png'); /* Hiệu ứng giấy vò nhẹ */
+        }
+
+        .menu-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            color: var(--primary-blue);
+            font-size: 2.5em;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .header p {
+            color: #64748b;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .section-title {
+            color: var(--primary-blue);
+            border-bottom: 3px solid var(--primary-blue);
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-top: 30px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .menu-item {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease;
+            border: 1px solid #e2e8f0;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+
+        .menu-item img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .item-details {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .item-name {
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-bottom: 8px;
+            color: #334155;
+        }
+
+        .item-price {
+            color: var(--accent-orange);
+            font-weight: 800;
+            font-size: 1.2em;
+        }
+
+        .promo-box {
+            background: linear-gradient(135deg, #fef08a 0%, #fde047 100%);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 40px;
+            text-align: center;
+            border: 2px dashed #ca8a04;
+        }
+
+        .promo-box h3 {
+            color: #854d0e;
+            margin: 0 0 10px 0;
+            font-size: 1.5em;
+        }
+
+        .promo-box p {
+            color: #713f12;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin: 0;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 500px) {
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="menu-container">
+    <div class="header">
+        <h1>Class 10G Menu</h1>
+        <p>ORIENTED GK67 - THPT HƯNG YÊN</p>
+    </div>
+
+    <h2 class="section-title">Food</h2>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1595295333158-4742f28fbd85?auto=format&fit=crop&w=400&q=80" alt="Lạp xưởng">
+            <div class="item-details">
+                <div class="item-name">Lạp xưởng</div>
+                <div class="item-price">15k / 1 cái</div>
+            </div>
+        </div>
+        
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=400&q=80" alt="Khoai tây lắc phô mai">
+            <div class="item-details">
+                <div class="item-name">Khoai tây lắc phô mai</div>
+                <div class="item-price">15k / 1 cốc</div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://mercifoods.vn/wp-content/uploads/2022/06/nem-chua-ran-3.jpg" alt="Nem chua rán">
+            <div class="item-details">
+                <div class="item-name">Nem chua rán</div>
+                <div class="item-price">6k / 1 cái</div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1619740455993-9e612b1af08a?auto=format&fit=crop&w=400&q=80" alt="Xúc xích">
+            <div class="item-details">
+                <div class="item-name">Xúc xích</div>
+                <div class="item-price">10k / 1 cái</div>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="section-title">Drink / Dessert</h2>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=400&q=80" alt="Trà đào">
+            <div class="item-details">
+                <div class="item-name">Trà đào</div>
+                <div class="item-price">10k / 1 cốc</div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Xu3jyX7csXa7xMxMZuyAN6abuoeIWZ2RtA&s" alt="Trà thái">
+            <div class="item-details">
+                <div class="item-name">Trà thái</div>
+                <div class="item-price">15k / 1 cốc</div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://file.hstatic.net/200000438087/file/menueditor_item_53169a5120cd4fa0_23d82711c5b44719b7cd9578ea535481_grande.jpg" alt="Tàu hũ trân châu đường đen">
+            <div class="item-details">
+                <div class="item-name">Tàu hũ trân châu đường đen</div>
+                <div class="item-price">20k / 1 cốc</div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1558160074-4d7d8bdf4256?auto=format&fit=crop&w=400&q=80" alt="Hồng trà">
+            <div class="item-details">
+                <div class="item-name">Hồng trà</div>
+                <div class="item-price">20k / 1 cái</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="promo-box">
+        <h3>✨ Ưu Đãi Đặc Biệt ✨</h3>
+        <p>Bill từ 50k tặng 1 slot xem Tarot Free!</p>
+    </div>
+
+</div>
+
+</body>
+</html>
